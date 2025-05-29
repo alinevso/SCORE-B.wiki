@@ -20,12 +20,12 @@ O objetivo principal do projeto é identificar padrões nos hábitos de consumo 
 
 A análise foi estruturada nas seis etapas do processo **CRISP-DM**:
 
-1. Business Understanding  
-2. Data Understanding  
-3. Data Preparation  
-4. Modeling  
-5. Evaluation  
-6. Deployment
+1. [Entendimento do Negócio](./01_business_understanding.md)
+2. [Entendimento dos Dados](./02_data_understanding.md)
+3. [Preparação dos Dados](./03_data_preparation.md)
+4. [Modelagem](./04_modeling.md)
+5. [Avaliação](./05_evaluation.md)
+6. [Implantação](./06_deployment.md)
 
 Ferramentas e linguagens utilizadas no projeto incluem **R**, **Excel**, **Power BI** e muitos **post-its 3M** 😄
 
