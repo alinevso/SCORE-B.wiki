@@ -1,6 +1,6 @@
 # Business Understanding / Entendimento do Negócio
 
-## Business Problem / Problema de Negócio
+## Business Problem
 
 Credit score is a measure that reflects lenders' confidence in an individual's ability to repay their debts. Credit score is influenced by various factors, including payment history, debt levels, and credit history. When a person has a low credit score, lenders may consider them to be in a higher risk category and, as a result, may offer higher interest rates or even deny loan and financing approvals.
 
